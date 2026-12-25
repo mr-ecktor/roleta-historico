@@ -1,0 +1,7 @@
+id,mesa,numero,cor,paridade,horario_brasilia,iniciado_utc,finalizado_utc,numeros_sorte
+6b2ddc32fa43006df19b9b81,Immersive Roulette (Evolution),16,Vermelho,Par,2026-12-25 00:00:01,2026-12-25T02:59:05.544Z,2026-12-25T03:00:01.382Z,
+pp-19890214619,Mega Roulette (Pragmatic),12,Vermelho,Par,2026-12-25 00:00:15,,2026-12-25T03:00:15.000Z,0x50 20x250 33x50
+6b2ddc40fa43006df19b9b85,Auto Roulette (Evolution),0,Verde,,2026-12-25 00:00:15,2026-12-25T02:59:39.958Z,2026-12-25T03:00:15.408Z,
+pp-19890215019,Auto Roulette (Pragmatic),11,Preto,Impar,2026-12-25 00:00:20,,2026-12-25T03:00:20.000Z,
+pp-19890216319,Mega Roulette (Pragmatic),16,Vermelho,Par,2026-12-25 00:00:55,,2026-12-25T03:00:55.000Z,13x50 15x50 25x100
+pp-19890216519,Auto Roulette (Pragmatic),26,Preto,Par,2026-12-25 00:00:58,,2026-12-25T03:00:58.000Z,
