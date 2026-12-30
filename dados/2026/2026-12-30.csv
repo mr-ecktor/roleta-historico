@@ -13,3 +13,50 @@ id,mesa,numero,cor,paridade,horario_brasilia,iniciado_utc,finalizado_utc,numeros
 6b3474b9fa43006df19cf1e2,Auto Roulette (Evolution),5,Vermelho,Impar,2026-12-30 00:04:23,2026-12-30T03:03:45.295Z,2026-12-30T03:04:23.751Z,
 6b3474e4fa43006df19cf1e9,Auto Roulette (Evolution),30,Vermelho,Par,2026-12-30 00:05:06,2026-12-30T03:04:26.799Z,2026-12-30T03:05:06.745Z,
 6b3474e7fa43006df19cf1eb,Immersive Roulette (Evolution),6,Preto,Par,2026-12-30 00:05:09,2026-12-30T03:04:19.109Z,2026-12-30T03:05:09.816Z,
+pp-19906988219,Speed Auto Roulette (Pragmatic),8,Preto,Par,2026-12-30 00:00:12,,2026-12-30T03:00:12.000Z,
+pp-19906988119,Auto Mega Roulette (Pragmatic),33,Preto,Impar,2026-12-30 00:00:18,,2026-12-30T03:00:18.000Z,0x100 24x50 36x50
+pp-19906989419,Speed Auto Roulette (Pragmatic),36,Vermelho,Par,2026-12-30 00:00:47,,2026-12-30T03:00:47.000Z,
+pp-19906989619,Auto Mega Roulette (Pragmatic),17,Preto,Impar,2026-12-30 00:01:03,,2026-12-30T03:01:03.000Z,1x100 6x150 26x150 33x100
+pp-19906990919,Speed Auto Roulette (Pragmatic),4,Preto,Par,2026-12-30 00:01:24,,2026-12-30T03:01:24.000Z,
+pp-19906991619,Auto Mega Roulette (Pragmatic),20,Preto,Par,2026-12-30 00:01:47,,2026-12-30T03:01:47.000Z,1x50 23x150 35x150
+pp-19906992419,Speed Auto Roulette (Pragmatic),33,Preto,Impar,2026-12-30 00:01:58,,2026-12-30T03:01:58.000Z,
+pp-19906994119,Speed Auto Roulette (Pragmatic),9,Vermelho,Impar,2026-12-30 00:02:32,,2026-12-30T03:02:32.000Z,
+pp-19906993419,Auto Mega Roulette (Pragmatic),8,Preto,Par,2026-12-30 00:02:33,,2026-12-30T03:02:33.000Z,5x150 18x200 21x50
+pp-19906995119,Speed Auto Roulette (Pragmatic),30,Vermelho,Par,2026-12-30 00:03:06,,2026-12-30T03:03:06.000Z,
+pp-19906995319,Auto Mega Roulette (Pragmatic),28,Preto,Par,2026-12-30 00:03:18,,2026-12-30T03:03:18.000Z,15x200 19x100 22x50
+pp-19906996219,Speed Auto Roulette (Pragmatic),32,Vermelho,Par,2026-12-30 00:03:43,,2026-12-30T03:03:43.000Z,
+pp-19906997019,Auto Mega Roulette (Pragmatic),12,Vermelho,Par,2026-12-30 00:04:02,,2026-12-30T03:04:02.000Z,36x50
+pp-19906997619,Speed Auto Roulette (Pragmatic),26,Preto,Par,2026-12-30 00:04:19,,2026-12-30T03:04:19.000Z,
+pp-19906998819,Auto Mega Roulette (Pragmatic),31,Preto,Impar,2026-12-30 00:04:46,,2026-12-30T03:04:46.000Z,20x100 27x150 35x100
+pp-19906999219,Speed Auto Roulette (Pragmatic),30,Vermelho,Par,2026-12-30 00:04:52,,2026-12-30T03:04:52.000Z,
+pp-19907000319,Auto Mega Roulette (Pragmatic),14,Vermelho,Par,2026-12-30 00:05:28,,2026-12-30T03:05:28.000Z,13x50 14x50
+pp-19907000619,Speed Auto Roulette (Pragmatic),10,Preto,Par,2026-12-30 00:05:28,,2026-12-30T03:05:28.000Z,
+6b34750cfa43006df19cf1f5,Auto Roulette (Evolution),34,Vermelho,Par,2026-12-30 00:05:47,2026-12-30T03:05:09.776Z,2026-12-30T03:05:47.276Z,
+pp-19907001919,Speed Auto Roulette (Pragmatic),17,Preto,Impar,2026-12-30 00:06:03,,2026-12-30T03:06:03.000Z,
+6b34751efa43006df19cf1f8,Immersive Roulette (Evolution),16,Vermelho,Par,2026-12-30 00:06:04,2026-12-30T03:05:12.816Z,2026-12-30T03:06:04.464Z,
+pp-19907002019,Auto Mega Roulette (Pragmatic),16,Vermelho,Par,2026-12-30 00:06:13,,2026-12-30T03:06:13.000Z,7x50 11x50 29x200
+6b347533fa43006df19cf1fe,Auto Roulette (Evolution),0,Verde,,2026-12-30 00:06:26,2026-12-30T03:05:50.300Z,2026-12-30T03:06:26.257Z,
+pp-19907003219,Speed Auto Roulette (Pragmatic),15,Preto,Impar,2026-12-30 00:06:36,,2026-12-30T03:06:36.000Z,
+pp-19907003819,Auto Mega Roulette (Pragmatic),3,Vermelho,Impar,2026-12-30 00:06:57,,2026-12-30T03:06:57.000Z,2x100 5x100 17x500
+6b347554fa43006df19cf204,Immersive Roulette (Evolution),15,Preto,Impar,2026-12-30 00:06:59,2026-12-30T03:06:07.527Z,2026-12-30T03:06:59.230Z,
+6b34755cfa43006df19cf207,Auto Roulette (Evolution),13,Preto,Impar,2026-12-30 00:07:06,2026-12-30T03:06:29.284Z,2026-12-30T03:07:06.740Z,
+pp-19907004519,Speed Auto Roulette (Pragmatic),12,Vermelho,Par,2026-12-30 00:07:13,,2026-12-30T03:07:13.000Z,
+pp-19907005519,Auto Mega Roulette (Pragmatic),34,Vermelho,Par,2026-12-30 00:07:40,,2026-12-30T03:07:40.000Z,22x150 28x50 30x50
+6b347588fa43006df19cf20d,Auto Roulette (Evolution),7,Vermelho,Impar,2026-12-30 00:07:50,2026-12-30T03:07:09.782Z,2026-12-30T03:07:50.745Z,
+6b347588fa43006df19cf20e,Immersive Roulette (Evolution),7,Vermelho,Impar,2026-12-30 00:07:50,2026-12-30T03:07:02.283Z,2026-12-30T03:07:50.956Z,
+pp-19907006219,Speed Auto Roulette (Pragmatic),26,Preto,Par,2026-12-30 00:07:51,,2026-12-30T03:07:51.000Z,
+pp-19907007119,Auto Mega Roulette (Pragmatic),11,Preto,Impar,2026-12-30 00:08:25,,2026-12-30T03:08:25.000Z,2x200 15x100 16x100
+pp-19907007519,Speed Auto Roulette (Pragmatic),32,Vermelho,Par,2026-12-30 00:08:26,,2026-12-30T03:08:26.000Z,
+6b3475b3fa43006df19cf216,Auto Roulette (Evolution),22,Preto,Par,2026-12-30 00:08:33,2026-12-30T03:07:53.787Z,2026-12-30T03:08:33.740Z,
+6b3475c0fa43006df19cf21a,Immersive Roulette (Evolution),13,Preto,Impar,2026-12-30 00:08:47,2026-12-30T03:07:53.991Z,2026-12-30T03:08:47.074Z,
+pp-19907008919,Speed Auto Roulette (Pragmatic),27,Vermelho,Impar,2026-12-30 00:09:04,,2026-12-30T03:09:04.000Z,
+pp-19907009019,Auto Mega Roulette (Pragmatic),13,Preto,Impar,2026-12-30 00:09:10,,2026-12-30T03:09:10.000Z,15x50 17x150
+6b3475d8fa43006df19cf21e,Auto Roulette (Evolution),30,Vermelho,Par,2026-12-30 00:09:11,2026-12-30T03:08:36.786Z,2026-12-30T03:09:11.254Z,
+pp-19907010319,Speed Auto Roulette (Pragmatic),10,Preto,Par,2026-12-30 00:09:39,,2026-12-30T03:09:39.000Z,
+6b3475fcfa43006df19cf226,Immersive Roulette (Evolution),2,Preto,Par,2026-12-30 00:09:47,2026-12-30T03:08:50.111Z,2026-12-30T03:09:47.017Z,
+6b347601fa43006df19cf227,Auto Roulette (Evolution),5,Vermelho,Impar,2026-12-30 00:09:52,2026-12-30T03:09:14.335Z,2026-12-30T03:09:52.241Z,
+pp-19907010719,Auto Mega Roulette (Pragmatic),7,Vermelho,Impar,2026-12-30 00:09:55,,2026-12-30T03:09:55.000Z,6x200 11x150 17x50
+pp-19907011919,Speed Auto Roulette (Pragmatic),30,Vermelho,Par,2026-12-30 00:10:15,,2026-12-30T03:10:15.000Z,
+6b34762afa43006df19cf232,Auto Roulette (Evolution),29,Preto,Impar,2026-12-30 00:10:33,2026-12-30T03:09:55.298Z,2026-12-30T03:10:33.237Z,
+pp-19907012719,Auto Mega Roulette (Pragmatic),2,Preto,Par,2026-12-30 00:10:41,,2026-12-30T03:10:41.000Z,17x100 29x250 34x200
+pp-19907013419,Speed Auto Roulette (Pragmatic),28,Preto,Par,2026-12-30 00:10:49,,2026-12-30T03:10:49.000Z,
